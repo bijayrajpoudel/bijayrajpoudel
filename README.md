@@ -21,8 +21,6 @@ I built my own Ludo game with AI, and it's live on Google Play with a ⭐ 4.9 ra
 |---|---|---|
 | [**Ludo Classic Original**](https://play.google.com/store/apps/details?id=com.bijayraj.ludoimperia) | Classic Ludo for your phone. Play offline with friends or the computer. Made with AI. | ✅ Live · ⭐ 4.9 |
 | **Ludo launch video** | A 72-second AI story video in Nepali for Reels, Shorts and TikTok | ✅ Done |
-| **Zenith Wings** | Space shooter game | 🧪 In testing |
-| **Twirlo** | Spin wheel and picker app | 🧪 In testing |
 | [**My website**](https://bijayrajpoudel.github.io) | Personal website, vibe coded with AI | ✅ Live |
 
 ### 🛠️ Tools I use
